@@ -1,6 +1,6 @@
 # YXboy_0.69 · City Desk
 
-A small news and blog website. Plain HTML, CSS and JavaScript: no build step, no server code, no dependencies.
+A small news and blog website in the **Metro signal** theme: black and signal-yellow, bold condensed headlines, route-map cover art. Plain HTML, CSS and JavaScript: no build step, no server code, no dependencies.
 
 ## Pages
 

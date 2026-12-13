@@ -31,20 +31,21 @@
 
   /* ---------- generated cover art: a pattern seeded by the slug ---------- */
   function cover(p) {
+    // Metro-style route map seeded by the slug: a signal-yellow line with stops on a dark ground.
     let h = 0; for (const c of p.slug) h = (h * 31 + c.charCodeAt(0)) >>> 0;
     const rnd = () => (h = (h * 1103515245 + 12345) >>> 0) / 4294967296;
-    const base = p.type === "news" ? "var(--accent)" : "var(--accent-2)";
-    let shapes = "";
-    for (let i = 0; i < 7; i++) {
-      const x = rnd() * 320, y = rnd() * 180, r = 20 + rnd() * 70;
-      shapes += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(0)}" fill="${base}" opacity="${(0.08 + rnd() * 0.18).toFixed(2)}"/>`;
-    }
-    for (let i = 0; i < 4; i++) {
-      const y = 20 + rnd() * 140;
-      shapes += `<path d="M0 ${y.toFixed(0)} Q160 ${(y + (rnd() - .5) * 120).toFixed(0)} 320 ${(y + (rnd() - .5) * 60).toFixed(0)}" stroke="${base}" stroke-width="${(1 + rnd() * 3).toFixed(1)}" fill="none" opacity=".45"/>`;
-    }
-    return `<div class="cover" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">${shapes}
-      <text x="16" y="164" font-family="'Source Serif 4', Georgia, serif" font-weight="700" font-size="22" fill="${base}">${esc(p.category)}</text></svg></div>`;
+    const pts = [[-10, 40 + rnd() * 100]];
+    for (let i = 1; i <= 3; i++) pts.push([i * 85 + rnd() * 30, 30 + rnd() * 110]);
+    pts.push([340, 40 + rnd() * 100]);
+    const d = "M" + pts.map(([x, y]) => `${x.toFixed(0)} ${y.toFixed(0)}`).join(" L");
+    const [a, b] = [pts[1], pts[3]];
+    const alt = `M${a[0].toFixed(0)} ${a[1].toFixed(0)} L${a[0].toFixed(0)} 150 L${b[0].toFixed(0)} 150 L${b[0].toFixed(0)} ${b[1].toFixed(0)}`;
+    const stops = pts.slice(1, 4).map(([x, y]) => `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="9" fill="#ffffff" stroke="#111111" stroke-width="3"/>`).join("");
+    const line = p.type === "news" ? "#ffcc1f" : "#4cc3d9";
+    return `<div class="cover" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+      <path d="${alt}" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="10 8" opacity=".45"/>
+      <path d="${d}" fill="none" stroke="${line}" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>${stops}
+      <text x="14" y="168" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-weight="800" font-size="20" letter-spacing="2" fill="#ffffff">${esc(p.category.toUpperCase())}</text></svg></div>`;
   }
 
   const kicker = p => `<span class="kicker ${p.type === "blog" ? "blog" : ""}">${p.type === "blog" ? "Blog" : "News"} · ${esc(p.category)}</span>`;
