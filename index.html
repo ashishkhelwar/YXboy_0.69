@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>City Desk · News and blogs</title>
+  <meta name="description" content="City news, explainers and blog posts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">C</span>City Desk</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="index.html" data-view="home">Home</a>
+        <a href="index.html?view=news" data-view="news">News</a>
+        <a href="index.html?view=blog" data-view="blog">Blog</a>
+        <button type="button" class="icon-btn" id="theme">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+  <div class="dateline"><div class="wrap"><span id="today"></span><span>News · Explainers · Blogs</span></div></div>
+
+  <main id="main" class="wrap">
+    <div class="toolbar">
+      <label class="search"><span class="sr-only">Search stories</span>
+        <input id="search" type="search" placeholder="Search stories" autocomplete="off">
+      </label>
+      <div class="chips" id="chips" aria-label="Filter by category"></div>
+    </div>
+
+    <div class="layout">
+      <div id="list-root"></div>
+      <aside class="sidebar">
+        <section class="box">
+          <h2>Most recent</h2>
+          <ol class="toplist" id="toplist"></ol>
+        </section>
+        <section class="box newsletter">
+          <h2>Get the weekly round-up</h2>
+          <form id="newsletter">
+            <label for="nl-email" class="sr-only">Email address</label>
+            <input id="nl-email" type="email" required placeholder="you@example.com">
+            <button class="btn" type="submit">Subscribe</button>
+            <p class="note" id="nl-msg" aria-live="polite">One email a week. Unsubscribe any time.</p>
+          </form>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><span>© City Desk</span><span>Edit stories in <code>assets/js/posts.js</code></span></div>
+  </footer>
+  <script src="assets/js/posts.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
