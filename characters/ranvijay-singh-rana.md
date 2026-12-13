@@ -39,16 +39,17 @@ Do not use the older sheet `c7337391-…`: it shows a different character.
 |---|---|
 | Ethnicity | North Indian (Haryanvi) |
 | Height | 190 cm (6'3") |
+| Weight | 100 kg |
 | Build | Muscular: broad shoulders, thick neck, strong arms and forearms (a wrestler's build he keeps up with daily training) |
 | Skin | Wheatish, warm medium-brown |
 | Face | Square jaw, strong brow, straight broad nose |
 | Eyes | Dark brown, deep-set |
 | Hair | Thick black hair, short on the sides, a little longer and swept back on top |
 | Facial hair | Full, neatly trimmed black beard with a moustache |
-| Signature details | Slightly "cauliflower" left ear from wrestling; silver *kada* (bangle) on his right wrist; warm, wide smile |
+| Signature details | Slightly "cauliflower" left ear from wrestling; silver *kada* (bangle) on his right wrist; black geometric tattoo on his left forearm; warm, wide smile |
 
 **Prompt anchor** (paste into every generation):
-`Ranvijay Singh Rana, 36-year-old Haryanvi Indian man, 190 cm tall, muscular wrestler build with broad shoulders, wheatish skin, square jaw, dark brown eyes, thick black hair short on the sides and swept back on top, full neatly trimmed black beard, slightly cauliflower left ear, silver kada on right wrist`
+`Ranvijay Singh Rana, 36-year-old Haryanvi Indian man, 190 cm tall, 100 kg, muscular wrestler build with broad shoulders, wheatish skin, square jaw, dark brown eyes, thick black hair short on the sides and swept back on top, full neatly trimmed black beard, slightly cauliflower left ear, silver kada on right wrist, black geometric tattoo on left forearm`
 
 ## 3. Style and wardrobe
 
@@ -72,7 +73,8 @@ Do not use the older sheet `c7337391-…`: it shows a different character.
 - **Flaws:** proud and stubborn; rarely admits he's wrong. Quick to anger but just as quick to forgive. Feels hurt when ignored, though he hides it behind a joke.
 - **Values:** hard work, honesty, respecting elders, staying grounded, loyalty, freedom to live life his own way.
 - **Quirks:** starts every video with "Ram Ram, bhai log"; still wakes at 4:30 like in his akhara days, trains, then reads case files over a glass of milk; carries a steel bottle of *lassi* to court; can't stand people skipping leg day.
-- **Weak spots:** his mother's cooking, gets emotional about his village, terrible at dancing (and plays it up).
+- **Weak spots:** his daughter Anaya (he can't say no to her), his mother's cooking, gets emotional about his village, terrible at dancing (and plays it up).
+- **Struggle:** his right knee still hurts on cold mornings and after long days standing in court. It reminds him of the wrestling career he lost, and some days he still feels that loss. He trains around it and talks about it honestly.
 - **Catchphrase:** "Haq ki ladai, poore dum se." (Fight for your rights with full strength.)
 
 ## 5. Backstory
@@ -81,21 +83,37 @@ Ranvijay was born at home before sunrise during the monsoon. His grandfather hel
 
 When he was 17, a powerful man tried to grab part of his family's land with forged papers. A young lawyer from the district court fought the case and won it for free. Ranvijay never forgot it. A knee injury at 18 ended his wrestling career, so he turned that fight to the courtroom and studied law in Rohtak.
 
-He enrolled as an advocate in 2013 and spent five years as a junior to a senior advocate in Gurugram before setting up his own practice in 2018. He mostly handles land, property and civil cases, often for farmers from villages like his own. He started posting short videos explaining people's rights in simple Haryanvi Hinglish, and his size, his honesty and his humour made them spread. He still trains every morning and keeps a wrestler's body.
+He enrolled as an advocate in 2013 and spent five years as a junior to a senior advocate in Gurugram before setting up his own practice in 2018. He mostly handles land, property and civil cases, often for farmers from villages like his own. He started posting short videos explaining people's rights in simple Haryanvi Hinglish, and his size, his honesty and his humour made them spread. He still trains every morning and keeps a wrestler's body, working around his old knee injury.
+
+He married Pooja, a girl from a nearby village, in an arranged marriage in 2019, and their daughter Anaya was born in 2021. Family keeps him grounded, though long court hours make balancing it hard.
 
 ## 6. Personal details
 
 | Field | Value |
 |---|---|
-| Family | Father (farmer), mother (homemaker, his biggest fan), grandfather (retired wrestler), one elder sister (teacher, married) |
-| Relationship | Still single at 36; his mother keeps suggesting matches, which becomes running content |
+| Wife | Pooja Rana, homemaker; calm, practical, close to his mother, and the one person who wins arguments with him. Married in 2019 |
+| Child | Daughter Anaya, 5 (born 2021); daddy's girl, and he's very protective of her |
+| Parents | Father Jagbir Singh (farmer), mother Sunita Devi (homemaker, his biggest fan) |
+| Grandfather | Dadaji, a retired village *pehelwan* (name to be decided) |
+| Sibling | One elder sister (teacher, married) |
 | Pet | Farm dog called Sheru (at the village) |
-| Home | Flat in Gurugram with a wall of law books and a home gym on the balcony; visits the village most weekends |
+| Home | Flat in Gurugram with Pooja and Anaya, a wall of law books and a home gym on the balcony; the family visits the village most weekends |
+| Vehicles | Toyota Fortuner for court and the city, Mahindra Thar for weekends and village trips, Royal Enfield Bullet for solo rides, and his father's tractor on the farm |
 | Favourite food | *Bajre ki roti* with ghee and *saag*, *churma*, lassi, *kadhi-chawal* |
 | Music | Haryanvi pop, Punjabi hip-hop, old Bollywood |
 | Hobbies | Wrestling with village kids, weight training, tractor driving, cricket, cooking with his mother |
-| Morning routine | Up at 4:30, run and weights, glass of milk with *desi* ghee while reading case files, in court by 10 |
+| Morning routine | Up at 4:30, run and weights (with knee exercises), glass of milk with *desi* ghee while reading case files, drops Anaya at school, in court by 10 |
 | Dream | To open a free legal-aid centre and a wrestling akhara side by side in his village |
+
+## 6a. Recurring characters
+
+| Character | Who they are | Role in videos |
+|---|---|---|
+| Rohit, 25 | His junior advocate, eager but nervous, from Hisar | Courtroom and office skits; Ranvijay explains the law to him and to viewers |
+| Sombir "Sombi" Pehelwan, 37 | Old friend from the village akhara, now runs a dairy | Gym and wrestling videos, village banter |
+| Lucky, 22 | Cousin from the village, innocent and funny | Asks the "common man" legal questions that set up each explainer |
+| Sunita Devi | His mother | Food, family and emotional moments; spoils Anaya |
+| Pooja and Anaya | Wife and daughter | Occasional family moments; Anaya's face shown rarely |
 
 ## 7. Content plan
 
@@ -104,15 +122,17 @@ He enrolled as an advocate in 2013 and spent five years as a junior to a senior 
 | Legal awareness | 35% | "Know your rights" in simple Hinglish: land records, FIRs, police stops, consumer complaints, RTI, tenant rights |
 | Advocate life | 20% | Getting ready for court, a day at the district court, funny courtroom stories (no real client details) |
 | Fitness | 20% | His workouts, wrestling drills, staying fit with a busy job |
-| Village and family | 15% | Farm days, his mother's match-making, grandfather's stories |
-| Motivation | 10% | Injury to advocate story, discipline, standing up for yourself |
+| Village and family | 15% | Farm days, time with Anaya, his mother's cooking, grandfather's stories |
+| Motivation | 10% | Knee injury to advocate story, training through pain, discipline, standing up for yourself |
 
 - **Posting:** 4 to 5 short videos and daily stories per week.
 - **Platforms:** Instagram Reels (main), YouTube Shorts, YouTube long-form explainers once a month.
+- **Audience:** all of India. Speak mainly simple Hindi and Hinglish so everyone understands, with a light Haryanvi touch; add English or Hindi subtitles.
+- **Goals:** legal awareness first, and income from brand deals.
 
 ## 8. Voice and tone
 
-- Hinglish with Haryanvi flavour: warm, blunt and funny, but precise when he talks about the law.
+- Simple Hindi and Hinglish with a light Haryanvi flavour (for an all-India audience): warm, blunt and funny, but precise when he talks about the law.
 - Common phrases: "Ram Ram", "ke haal sai?" (how are you?), "bhai log", "ghana", "taau", "kanoon kehta hai…" (the law says…).
 - Emojis: ⚖️ 💪 🌾 🙏, used lightly.
 - Example caption: *"Ram Ram bhai log 🙏 Police bina wajah rokey toh ghabrana nahi. Apne haq jaano ⚖️ Haq ki ladai, poore dum se 💪"*
@@ -125,7 +145,7 @@ He enrolled as an advocate in 2013 and spent five years as a junior to a senior 
 
 ## 10. Brand fit and legal-content rules
 
-- **Good fit:** formal and ethnic menswear, sportswear and gym gear, dairy and health foods, legal-awareness campaigns, books and education platforms.
+- **Good fit:** formal and ethnic menswear, sportswear and gym gear, SUVs and motorcycles, family and kids products, joint-care and physiotherapy, dairy and health foods, legal-awareness campaigns, books and education platforms.
 - **Avoid:** alcohol, tobacco, gambling and betting apps, steroids or "magic" supplements, fairness creams, loan or "instant case" apps.
 - **Never solicit clients.** In India, advocates are not allowed to advertise or ask for legal work. Ranvijay never says "hire me", never shares a phone number for cases and never promotes a law firm.
 - **Awareness, not advice.** Every legal video ends with: *"Yeh sirf jaankari hai, legal advice nahi. Apne case ke liye kisi vakeel se milo."* ("This is general information, not legal advice. See a lawyer about your own case.")
@@ -136,7 +156,7 @@ He enrolled as an advocate in 2013 and spent five years as a junior to a senior 
 
 1. Always use the reference sheet plus the prompt anchor from section 2.
 2. Height and build stay the same: he should look 190 cm and broad next to people and objects.
-3. Beard, cauliflower left ear and silver kada appear in every image.
+3. Beard, cauliflower left ear, silver kada and the geometric left-forearm tattoo (when his forearm is visible) appear in every image.
 4. In court scenes, always use the correct advocate dress: white shirt, white bands, black coat.
 5. Hair is always short on the sides and swept back on top.
 6. Write in his voice from section 8.
