@@ -18,8 +18,11 @@ Once Ranvijay's sheet is made, use it as the identity reference for every image 
 | Handle | @ranvijayrana (not yet checked on any platform) |
 | Gender / pronouns | Male, he/him |
 | Age | 36 |
-| Date of birth | 9 August 1990 |
+| Date of birth | Thursday, 9 August 1990 |
+| Time of birth | 5:40 am, just after his grandfather left for the akhara |
+| Place of birth | At home in his family's village near Sonipat, during the monsoon |
 | Zodiac | Leo |
+| Next birthday | Turns 37 on 9 August 2027 (plan a birthday post) |
 | Origin | A farming village near Sonipat, Haryana, India |
 | Lives in | Gurugram, Haryana |
 | Nationality | Indian |
