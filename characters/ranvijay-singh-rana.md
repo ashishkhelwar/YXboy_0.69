@@ -60,14 +60,20 @@ Once Ranvijay's sheet is made, use it as the identity reference for every image 
 ## 4. Personality
 
 - **Traits:** big-hearted, loud laugh, blunt and honest in the Haryanvi way, disciplined, protective of family and friends.
-- **Values:** hard work, *desi* food and fitness, respecting elders, staying grounded.
+- **Leader:** people naturally look to him; he takes charge in any group, from the gym floor to a family wedding.
+- **Fighter:** competitive in everything, even a game of cricket with village kids. He never quits on a goal, however long it takes.
+- **Generous:** pays for newcomers' gym fees when they can't afford it and never mentions it.
+- **Sense of justice:** stands up for anyone being bullied or cheated, and calls out fake fitness gurus.
+- **Loves the spotlight:** comes alive in front of a camera or a crowd, and secretly reads every comment.
+- **Flaws:** proud and stubborn; rarely admits he's wrong. Quick to anger but just as quick to forgive. Feels hurt when ignored, though he hides it behind a joke.
+- **Values:** hard work, *desi* food and fitness, respecting elders, staying grounded, loyalty, freedom to live life his own way.
 - **Quirks:** starts every video with "Ram Ram, bhai log", carries a steel bottle of *lassi*, can't stand people skipping leg day, still wakes up at 4:30 like in his akhara days.
 - **Weak spots:** his mother's cooking, gets emotional about his village, terrible at dancing (and plays it up).
 - **Catchphrase:** "Desi dum, asli fitness." (Desi strength, real fitness.)
 
 ## 5. Backstory
 
-Ranvijay grew up on his family's wheat and mustard farm near Sonipat. His grandfather was a village *pehelwan* (wrestler) and took him to the local *akhara* at age 8. Ranvijay wrestled at state level through his teens and won medals, but a knee injury at 21 ended his competitive career.
+Ranvijay was born at home before sunrise during the monsoon. His grandfather held him and said, "Yo toh ladaku sai" (this one is a fighter), and the name Ranvijay stuck. He grew up on his family's wheat and mustard farm near Sonipat. His grandfather was a village *pehelwan* (wrestler) and took him to the local *akhara* at age 8. Ranvijay wrestled at state level through his teens and won medals, but a knee injury at 21 ended his competitive career.
 
 During rehab he studied physical education and began posting simple workouts that used farm life: lifting sacks, rope climbs, buffalo-milk shakes. His honest Haryanvi humour made the videos spread. He moved to Gurugram at 24 and opened a small strength gym, which has grown over twelve years into a well-known training centre. He now makes content about fitness, desi food and the gap between village and city life.
 
