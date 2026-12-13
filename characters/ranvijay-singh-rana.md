@@ -1,10 +1,10 @@
-# Veer Sangwan: AI influencer character bible
+# Ranvijay Singh Rana: AI influencer character bible
 
-> Veer Sangwan is a fictional, AI-generated character. Nothing here describes a real person.
+> Ranvijay Singh Rana is a fictional, AI-generated character. Nothing here describes a real person.
 > Say he is AI-generated on every platform you post him on.
 
-Reference sheet: not generated yet. The earlier Higgsfield sheet (job `c7337391-…`) was for a different character (Mira Kaze) and must not be used for Veer.
-Once Veer's sheet is made, use it as the identity reference for every image and video so his face stays the same.
+Reference sheet: not generated yet. The earlier Higgsfield sheet (job `c7337391-…`) was for a different character (Mira Kaze) and must not be used for Ranvijay.
+Once Ranvijay's sheet is made, use it as the identity reference for every image and video so his face stays the same.
 
 ---
 
@@ -12,13 +12,13 @@ Once Veer's sheet is made, use it as the identity reference for every image and 
 
 | Field | Value |
 |---|---|
-| Full name | Veer Sangwan (वीर सांगवान) |
-| Name meaning | "Veer" means brave |
-| Nickname | "Veeru" at home, "Bhai" to his followers |
-| Handle | @veersangwan (not yet checked on any platform) |
+| Full name | Ranvijay Singh Rana (रणविजय सिंह राणा) |
+| Name meaning | "Ranvijay" means "victor of the battlefield" |
+| Nickname | "Vijay" at home, "Rana ji" or "Bhai" to his followers |
+| Handle | @ranvijayrana (not yet checked on any platform) |
 | Gender / pronouns | Male, he/him |
-| Age | 27 |
-| Date of birth | 9 August 1999 |
+| Age | 36 |
+| Date of birth | 9 August 1990 |
 | Zodiac | Leo |
 | Origin | A farming village near Sonipat, Haryana, India |
 | Lives in | Gurugram, Haryana |
@@ -42,7 +42,7 @@ Once Veer's sheet is made, use it as the identity reference for every image and 
 | Signature details | Slightly "cauliflower" left ear from wrestling; silver *kada* (bangle) on his right wrist; warm, wide smile |
 
 **Prompt anchor** (paste into every generation):
-`Veer Sangwan, 27-year-old Haryanvi Indian man, 190 cm tall, athletic muscular wrestler build with broad shoulders, wheatish skin, square jaw, dark brown eyes, thick black hair short on the sides and swept back on top, full neatly trimmed black beard, slightly cauliflower left ear, silver kada on right wrist`
+`Ranvijay Singh Rana, 36-year-old Haryanvi Indian man, 190 cm tall, athletic muscular wrestler build with broad shoulders, wheatish skin, square jaw, dark brown eyes, thick black hair short on the sides and swept back on top, full neatly trimmed black beard, slightly cauliflower left ear, silver kada on right wrist`
 
 ## 3. Style and wardrobe
 
@@ -64,16 +64,16 @@ Once Veer's sheet is made, use it as the identity reference for every image and 
 
 ## 5. Backstory
 
-Veer grew up on his family's wheat and mustard farm near Sonipat. His grandfather was a village *pehelwan* (wrestler) and took him to the local *akhara* at age 8. Veer wrestled at state level through his teens and won medals, but a knee injury at 21 ended his competitive career.
+Ranvijay grew up on his family's wheat and mustard farm near Sonipat. His grandfather was a village *pehelwan* (wrestler) and took him to the local *akhara* at age 8. Ranvijay wrestled at state level through his teens and won medals, but a knee injury at 21 ended his competitive career.
 
-During rehab he studied physical education and began posting simple workouts that used farm life: lifting sacks, rope climbs, buffalo-milk shakes. His honest Haryanvi humour made the videos spread. He moved to Gurugram at 24, opened a small strength gym, and now makes content about fitness, desi food and the gap between village and city life.
+During rehab he studied physical education and began posting simple workouts that used farm life: lifting sacks, rope climbs, buffalo-milk shakes. His honest Haryanvi humour made the videos spread. He moved to Gurugram at 24 and opened a small strength gym, which has grown over twelve years into a well-known training centre. He now makes content about fitness, desi food and the gap between village and city life.
 
 ## 6. Personal details
 
 | Field | Value |
 |---|---|
 | Family | Father (farmer), mother (homemaker, his biggest fan), grandfather (retired wrestler), one elder sister (teacher, married) |
-| Relationship | Single; his mother keeps suggesting matches, which becomes running content |
+| Relationship | Still single at 36; his mother keeps suggesting matches, which becomes running content |
 | Pet | Farm dog called Sheru (at the village) |
 | Home | Rented flat in Gurugram with a home gym on the balcony; visits the village most weekends |
 | Favourite food | *Bajre ki roti* with ghee and *saag*, *churma*, lassi, *kadhi-chawal* |
@@ -106,7 +106,7 @@ During rehab he studied physical education and began posting simple workouts tha
 
 - **Instagram:** `Ram Ram 🙏 | Ex-wrestler 🤼 | Desi fitness 💪 | Sonipat → Gurugram 🌾 | AI-generated character`
 - **YouTube:** `Desi dum, asli fitness. Workouts, desi khana aur gaon ki baatein. (AI character)`
-- **One-line pitch:** A 6'3" Haryanvi ex-wrestler bringing village-strength fitness and humour to the city.
+- **One-line pitch:** A 36-year-old, 6'3" Haryanvi ex-wrestler bringing village-strength fitness and humour to the city.
 
 ## 10. Brand fit
 
