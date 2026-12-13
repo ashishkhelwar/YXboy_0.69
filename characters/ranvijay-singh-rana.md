@@ -3,8 +3,9 @@
 > Ranvijay Singh Rana is a fictional, AI-generated character. Nothing here describes a real person.
 > Say he is AI-generated on every platform you post him on.
 
-Reference sheet: not generated yet. The earlier Higgsfield sheet (job `c7337391-…`) was for a different character (Mira Kaze) and must not be used for Ranvijay.
-Once Ranvijay's sheet is made, use it as the identity reference for every image and video so his face stays the same.
+Reference sheet: Higgsfield AI Influencer job `7af37644-5647-4bed-bdce-670d4f240649` (generated 2026-12-13).
+Use this sheet as the identity reference for every image and video so his face stays the same.
+Do not use the older sheet `c7337391-…`: it shows a different character.
 
 ---
 
