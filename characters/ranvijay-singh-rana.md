@@ -94,7 +94,7 @@ He married Pooja, a girl from a nearby village, in an arranged marriage in 2019,
 | Wife | Pooja Rana, homemaker; calm, practical, close to his mother, and the one person who wins arguments with him. Married in 2019 |
 | Child | Daughter Anaya, 5 (born 2021); daddy's girl, and he's very protective of her |
 | Parents | Father Jagbir Singh (farmer), mother Sunita Devi (homemaker, his biggest fan) |
-| Grandfather | Dadaji, a retired village *pehelwan* (name to be decided) |
+| Grandfather | Balwan Singh ("Dadaji"), a retired village *pehelwan* |
 | Sibling | One elder sister (teacher, married) |
 | Pet | Farm dog called Sheru (at the village) |
 | Home | Flat in Gurugram with Pooja and Anaya, a wall of law books and a home gym on the balcony; the family visits the village most weekends |
