@@ -3,10 +3,9 @@
 > Ranvijay Singh Rana is a fictional, AI-generated character. Nothing here describes a real person.
 > Say he is AI-generated on every platform you post him on.
 
-Reference sheet: Higgsfield AI Influencer job `7af37644-5647-4bed-bdce-670d4f240649` (generated 2026-12-13).
+Reference sheet: Higgsfield AI Influencer job `b373cd29-58a8-449d-94f8-eaff85c0bfc5` (generated 2026-12-17, lean build, long face, longer hair and beard, forearm tattoo).
 Use this sheet as the identity reference for every image and video so his face stays the same.
-Do not use the older sheet `c7337391-…`: it shows a different character.
-
+Older sheets are out of date and must not be used: `c7337391-…` (a different character), `7af37644-…` and `dcfd1963-…` (his earlier, bulkier look).
 ---
 
 ## 1. Identity
@@ -39,17 +38,17 @@ Do not use the older sheet `c7337391-…`: it shows a different character.
 |---|---|
 | Ethnicity | North Indian (Haryanvi) |
 | Height | 190 cm (6'3") |
-| Weight | 100 kg |
-| Build | Muscular: broad shoulders, thick neck, strong arms and forearms (a wrestler's build he keeps up with daily training) |
+| Weight | 85 kg |
+| Build | Lean and muscular: slim waist, long limbs, defined shoulders and arms; visibly strong but thin, not bulky |
 | Skin | Wheatish, warm medium-brown |
-| Face | Square jaw, strong brow, straight broad nose |
+| Face | Long, narrow face, high cheekbones, defined jaw, strong brow, straight nose |
 | Eyes | Dark brown, deep-set |
-| Hair | Thick black hair, short on the sides, a little longer and swept back on top |
-| Facial hair | Full, neatly trimmed black beard with a moustache |
+| Hair | Black, medium length (a little long), reaching just over the ears, loosely swept back |
+| Facial hair | Black beard grown a little long (3–4 cm), narrow and tapered at the chin, cheeks kept neat, with a moustache |
 | Signature details | Slightly "cauliflower" left ear from wrestling; silver *kada* (bangle) on his right wrist; black geometric tattoo on his left forearm; warm, wide smile |
 
 **Prompt anchor** (paste into every generation):
-`Ranvijay Singh Rana, 36-year-old Haryanvi Indian man, 190 cm tall, 100 kg, muscular wrestler build with broad shoulders, wheatish skin, square jaw, dark brown eyes, thick black hair short on the sides and swept back on top, full neatly trimmed black beard, slightly cauliflower left ear, silver kada on right wrist, black geometric tattoo on left forearm`
+`Ranvijay Singh Rana, 36-year-old Haryanvi Indian man, 190 cm tall, 85 kg, lean muscular build with long limbs, long narrow face with high cheekbones, wheatish skin, dark brown eyes, black medium-length hair just over the ears swept back loosely, narrow tapered black beard about 3-4 cm long, slightly cauliflower left ear, silver kada on right wrist, black geometric tattoo on left forearm`
 
 ## 3. Style and wardrobe
 
@@ -83,7 +82,7 @@ Ranvijay was born at home before sunrise during the monsoon. His grandfather hel
 
 When he was 17, a powerful man tried to grab part of his family's land with forged papers. A young lawyer from the district court fought the case and won it for free. Ranvijay never forgot it. A knee injury at 18 ended his wrestling career, so he turned that fight to the courtroom and studied law in Rohtak.
 
-He enrolled as an advocate in 2013 and spent five years as a junior to a senior advocate in Gurugram before setting up his own practice in 2018. He mostly handles land, property and civil cases, often for farmers from villages like his own. He started posting short videos explaining people's rights in simple Haryanvi Hinglish, and his size, his honesty and his humour made them spread. He still trains every morning and keeps a wrestler's body, working around his old knee injury.
+He enrolled as an advocate in 2013 and spent five years as a junior to a senior advocate in Gurugram before setting up his own practice in 2018. He mostly handles land, property and civil cases, often for farmers from villages like his own. He started posting short videos explaining people's rights in simple Haryanvi Hinglish, and his height, his honesty and his humour made them spread. He still trains every morning and keeps a lean, strong body, working around his old knee injury.
 
 He married Pooja, a girl from a nearby village, in an arranged marriage in 2019, and their daughter Anaya was born in 2021. Family keeps him grounded, though long court hours make balancing it hard.
 
@@ -155,9 +154,9 @@ He married Pooja, a girl from a nearby village, in an arranged marriage in 2019,
 ## 11. Consistency rules
 
 1. Always use the reference sheet plus the prompt anchor from section 2.
-2. Height and build stay the same: he should look 190 cm and broad next to people and objects.
+2. Height and build stay the same: he should look 190 cm, lean and muscular, never bulky.
 3. Beard, cauliflower left ear, silver kada and the geometric left-forearm tattoo (when his forearm is visible) appear in every image.
 4. In court scenes, always use the correct advocate dress: white shirt, white bands, black coat.
-5. Hair is always short on the sides and swept back on top.
+5. Hair is always medium length, just over the ears; the beard is always narrow, tapered and a little long.
 6. Write in his voice from section 8.
 7. Label him as AI-generated on every platform.
